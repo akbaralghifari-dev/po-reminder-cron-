@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "dependencies": {
-    "puppeteer": "^23.0.0"
+    "puppeteer": "^25.0.0"
+  },
+  "allowScripts": {
+    "puppeteer@25.19.0": true
   }
 }
